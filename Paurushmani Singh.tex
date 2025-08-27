@@ -1,0 +1,267 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Medium Length Graduate Curriculum Vitae
+% LaTeX Template
+% Version 1.2 (3/28/15)
+%
+% This template has been downloaded from:
+% http://www.LaTeXTemplates.com
+%
+% Original author:
+% Rensselaer Polytechnic Institute 
+% (http://www.rpi.edu/dept/arc/training/latex/resumes/)
+%
+% Modified by:
+% Daniel L Marks <xleafr@gmail.com> 3/28/2015
+%
+% Important note:
+% This template requires the res.cls file to be in the same directory as the
+% .tex file. The res.cls file provides the resume style used for structuring the
+% document.
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%-------------------------------------------------------------------------------
+%	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
+%-------------------------------------------------------------------------------
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% You can have multiple style options the legal options ones are:
+%
+%   centered:	the name and address are centered at the top of the page 
+%				(default)
+%
+%   line:		the name is the left with a horizontal line then the address to
+%				the right
+%
+%   overlapped:	the section titles overlap the body text (default)
+%
+%   margin:		the section titles are to the left of the body text
+%		
+%   11pt:		use 11 point fonts instead of 10 point fonts
+%
+%   12pt:		use 12 point fonts instead of 10 point fonts
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\fullhrulefill}{%
+  \hspace*{-\sectionwidth}\hrulefill%
+  }
+\documentclass[]{res}
+% Default font is the helvetica postscript font
+\usepackage{helvet}
+\usepackage{url}
+\usepackage{amsmath}
+% Increase text height
+\textheight=13in
+\begin{document}
+
+
+%-------------------------------------------------------------------------------
+%	NAME AND ADDRESS SECTION
+%-------------------------------------------------------------------------------
+
+\name{\Huge{Paurushmani Singh}}
+
+% Note that addresses can be used for other contact information:
+% -phone numbers
+% -email addresses
+% -linked-in profile
+
+\address{\url{github.com/paurushmani}
+\\\url{www.linkedin.com/in/paurushmani/}
+}
+% \address{\\\\Eligible to Intern or coop in the U.S with CPT}
+% Uncomment to add a third address
+\address{paurushmani@gmail.com\\(979)-739-9252}
+%-------------------------------------------------------------------------------
+\begin{resume}
+
+
+%-------------------------------------------------------------------------------
+% Modify the format of each position
+\begin{format}
+\title{l}\\
+\dates{l}\location{r}\\
+\body\\
+\end{format}
+%-------------------------------------------------------------------------------
+
+%-------------------------------------------------------------------------------
+%	EDUCATION SECTION
+%-------------------------------------------------------------------------------
+\section{EDUCATION}
+\textbf{Texas A\&M University, College of Engineering}\hfill GPA: 3.9/4.0\\
+{\sl M.S. Computer Engineering, Robotics}\hfill 5/25 – Current\\
+{\sl B.S. Computer Engineering, Engineering Honors}\hfill8/18 – 12/21
+\section{EXPERIENCE}
+% \noindent\rule{8cm}{0.4pt}
+\textbf{Apptronik}\hfill Austin, TX\\
+{\sl Robotics Engineer}\hfill 3/24 - 2/25
+% {\sl Software Engineer}\hfill 1/22 – 2/24
+\begin{itemize}
+% \item Working closely with the test team, developing and executing end-to-end system tests for ROS based bi-ped Humanoid robots in C++ and Python. Testing locomotion and both gross and dexterous manipulation.
+% \item Leading robot operations, ensuring uptime for all robots, and running demos for high-priority investors and clients.
+% \item Spearheaded unifying across systems configuration parameters working closely with the Firmware team and Hardware team to find key differences in the manufacturing processes to reduce manufacturing irregularities.
+% \item Working with Controls, Planning, Autonomy, Navigation and Perception teams to design and execute SLAM, RL, LFD and Tele-Op testing
+% \item Developed process for root cause analysis of hardware failures mitigating robot down-time and streamlining hardware repairs.
+
+\item Designed and executed end-to-end dexterous and loco-manipulation tests for ROS-based biped humanoid robots.
+% using C++ and Python\\ covering .
+\item Ensured end-to-end test coverage and stress testing for stability through collaboration with Controls, Planning,\\ Autonomy, Navigation and Perception teams to design and execute SLAM, RL, LFD and Tele-Op testing.
+\item Optimized the process for root cause analysis of hardware failures and implemented Grafana-based metrics\\ tracking, reducing downtime and enhancing repair efficiency.
+\item Unified systems configuration parameters for the Firmware and Hardware teams to reduce manufacturing irregularities.
+% \item Led robot operations and deployment , maximizing fleet uptime and conducting demos for key investors and clients and leading site deployment missions
+\item Led customer deployment missions and robot operations, maximizing fleet uptime and conducting demos for key investors and clients 
+% \item Aided expansion and led onboarding of new members to equip the team for added responsibilities.
+\end{itemize}
+
+\textbf{Arista Networks, Inc.}\hfill Austin, TX\\
+{\sl Software Engineering, Software Engineer Intern}\hfill 1/22 – 2/24, 6/21 – 8/21
+% {\sl Software Engineer}\hfill 1/22 – 2/24
+\begin{itemize}
+\item Working on the Openconfig team enhancing the gRPC network layer in the gNMI space closely\\ delivering features to clients including Google, Microsoft, and Facebook.
+\item Spearheading the design and first-ever implementation of Google-introduced vendor-neutral network\\ standards for authorization on the gRPC layer, putting Arista at the forefront of the networking industry.
+% \item Headed the bug resolution team triaging and debugging system-wide bugs, increasing system pass rates\\ from 70\% to 90\%, demonstrating expertise in GoLang and deep understanding of network switch architecture.
+% \item Authored multiple scale tests using simulated and physical devices to eliminate critical security threats on the\\ L2 and L3 network layer demonstrating a deep understanding of the EOS system.
+% \item Developed and deployed multiple YANG models, focusing on YANG leaves integration and Openconfig\\ mapping to provide critical component data and resolve P0 and P1 feature requests for Google, Facebook and Microsoft.
+% \item Drove and delivered projects to improve efficiency for the Openconfig client, bringing down time complexities from O(n\textsuperscript2) to O(n) critical to secure customers for Arista.
+% \item Authored multiple mapping projects to provide critical component data to customers via OpenConfig 
+\end{itemize}
+\textbf{Department of Defense, Airforce}\hfill College Station, TX\\
+{\sl Senior Design Project}\hfill 1/21 – 12/21
+\begin{itemize}
+\item Headed the DoD project team to develop and deliver Fallen Object Detection mats for the DoD, preventing\\ millions of dollars of potential damage and hours lost by engineers looking for debris in aircraft.
+\end{itemize}
+
+% \textbf{Arista Networks, Inc.}\hfill Austin, TX\\
+% {\sl Software Engineering Intern}\hfill 6/21 – 8/21
+% \begin{itemize}
+% \item Delivered three mentor-led projects in the VxLAN team, impacting key customers like Amazon.
+% \item Enhanced testing tool efficiency by 500\%, significantly optimizing performance and productivity.
+% \end{itemize}
+
+\textbf{TAMU Hardware Security SETH Lab }\hfill College Station, TX\\
+{\sl Research Assistant}\hfill 8/19 – 12/20
+\begin{itemize}
+% \item Working on Hardware Security related research project
+\item Devised a verification methodology to find security bugs in SoCs, developing a tool in Python \\ to find bugs in open-source RTL SoC designs using techniques like Fuzzing.
+% \item Developing a method and tool to find bugs in SOCs, and documenting it
+\end{itemize}
+
+
+\textbf{Krueger Labs}\hfill College Station, TX\\
+{\sl Computer Engineer}\hfill 6/20 – 8/20
+\begin{itemize}
+\item Worked on developing and optimizing the first-ever helmet-mounted device to detect concussions\\in real-time using pupil and head tracking neural networks and tested on an embedded environment. 
+% \item Developed and optimized pupil and head tracking neural networks and tested on an embedded environment 
+\end{itemize}
+
+% \textbf{Texas A\&M SEC Directed Internship}\hfill College Station, TX\\
+% {\sl RideSafe Project- Redesigning the Bus system}\hfill 5/20 – 7/20\\
+% \begin{itemize}
+% \item Coordinate 12 teams, 100+ members, and over \$20,000 in spend to build robots to compete in largest global robotics competition
+% \item Manage hardware development and operations, and engage with corporate sponsors
+% \end{itemize}
+\textbf{Texas A\&M RoboMaster Robotics Team}\hfill College Station, TX\\
+{\sl President}\hfill 8/18 – 12/21
+\begin{itemize}
+\item As a founding member, led the growth of the campus's largest robotics organization, coordinating 12 teams and\\ over 100+ members with a budget of \$20,000, managing hardware, operations, and corporate sponsorships.
+\item Primarily working on hardware and software integration \& embedded layer using RTOS on STM32 microcontrollers.
+% \item Coordinate 12 teams, 100+ members, and over \$20,000 in spend to build robots to compete in largest global robotics competition managing hardware development and operations, and engage with corporate sponsors
+\end{itemize}
+
+% \textbf{Smart Pantry Startup, Engineering Incubator - Engineering INC.}\hfill College Station, TX\\
+% {\sl Founder}\hfill 7/20 – Present
+% \begin{itemize}
+% % \item Developing IOT based smart modular pantry mats for home and industry to keep track of items 
+% % \item Working to develop and sell an IOT based smart modular pantry mats for home and industry
+% \end{itemize}
+
+\textbf{Teacher’s Assistant, Texas A\&M}\hfill College Station, TX\\
+{\sl ENGR 102- Introduction to Python and Programming}\hfill 8/19 – 12/20
+\begin{itemize}
+\item Facilitated classroom instruction as a Teaching Assistant via assignment grading, lab sessions, and office hours.
+\end{itemize}
+\textbf{Aditya Birla Group}\hfill Mumbai, India\\
+{\sl Software Engineering Intern}\hfill 5/19 – 7/19
+\begin{itemize}
+\item Created the first-ever data-based predictive model for the entire copper manufacturing arm of \\the company which achieved 99\% model accuracy in using past data.
+\item Implemented Neural Networks to derive and develop Python based analytical ML models.
+\end{itemize}
+% \textbf{Author: instructables.com – world’s largest show-and-tell website}\hfill %Mumbai, India
+% \begin{itemize}
+% \item Achieved first place in the International Power Supply Contest
+% \item Authored multiple articles with over 150,000 views and worked with corporate sponsors
+% \end{itemize}
+% \textbf{TechShiksha}\hfill Mumbai, India\\
+% {\sl Summer Volunteer Intern}\hfill 6/16 – 8/16
+% \begin{itemize}
+% \item Partnered with an educational non-profit to provide education to underprivileged communities, teaching over 50 students on the fundamentals of electronics and led 4 project teams to the Indian National Science Congress
+% \end{itemize}
+%-------------------------------------------------------------------------------
+
+%-------------------------------------------------------------------------------
+%	COMPUTER SKILLS SECTION
+%-------------------------------------------------------------------------------
+\section{TECHNICAL\\SKILLS}
+
+\textbf{Programming Languages: }GoLang, Python, C++, C, TACC, MATLAB, Verilog, SQL/MySQL, R, \LaTeX\\
+\textbf{Embedded System: }FPGA, STM32, ARM, Arduino, KEIL5, CubeMX, Raspberry Pi, ROS 1 \& 2, UART, I2C, CAN \\
+% \textbf{Design: }SOLIDWORKS, KiCad, ExpressPCB, EAGLE, other PCB Design software\\
+% \textbf{Skills: } Soldering, Mill, Lathe, Welding, 3D-printing\\
+\textbf{Tools: }Unix/Linux, GRPC, Machine Learning, AI, Git, Perforce, Jenkins, CI/CD Pipelines, LABView,\\ Flask, SKLearn, Tensorflow, Keras, Google Voice, Twilio, Azure, AR-VR Tools, UNITY, Google Cloud, Heroku
+
+% \section{}
+\section{RELEVANT COURSEWORK}
+\textbf{Computer Science:}
+% \text CSCE 121-Intro to program design and concept, CSCE 222-Descrete structures and computing, CSCE 221- Data structures and algorithms, CSCE 315- Programming Studio, CSCE 313-Intro to Comp. Sys, CSCE 421-Machine Learning, CSCE 485-Robotics
+\text Intro to program design and concept, Discrete structures and computing, Data structures, and\\ algorithms, Programming Studio, Intro to Comp. Sys, Machine Learning, Robotics, Cloud Computing
+
+\textbf{Electrical:}
+% \text ECEN 248-Digital Sys., ECEN 214-Electric circuit theory, ECEN 350-Computer Architecture and Design, ECEN 449 - Microprocess. Sys, ECEN 314-Signals and Systems, ECEN 325-Electronics, ECEN 454-Digital Integrated Circuit Design
+\text Digital Sys., Electric circuit theory, Computer Architecture and Design,  Microprocess. Sys, Signals and Systems, Electronics, Digital Integrated Circuit Design, Linear Control Sys.
+%-------------------------------------------------------------------------------
+
+%-------------------------------------------------------------------------------
+%	Projects
+%-------------------------------------------------------------------------------
+\section{PROJECTS\\\&\\HACKATHONS}
+\textbf{Rowdy Hacks - Best UI/UX Award - Apartly}\hfill 3/20- College Station, TX
+% \begin{itemize}
+% \item Developed an app, Apartly,which is an end to end platform that allows the elderly to virtually and easily join interest group meetings over platforms like Zoom.
+% \end{itemize}
+
+
+\textbf{TAMU Datathon - Top 5 on the leaderboard- Conoco Phillips Challenge}\hfill 10/19- College Station, TX
+% \begin{itemize}
+% \item Used machine Learning, Neural Networks and other data Science algorithms to develop a model in Python to predict the failure of an oil rig.
+% \end{itemize}
+
+\textbf{Aggies Invent The Internet of Things - 2nd Place }\hfill 10/18 - College Station, TX
+
+\textbf{SpaceCRAFT VR hackathon at SXSW - 2nd Place}\hfill 3/19 - Austin, TX
+
+% \textbf{TAMU Hack 2019 - Whodis App}\hfill 1/19- College Station, TX
+% \begin{itemize}
+% \item Used Twilio, Google voice API, Microsoft Azure to make a Python app for user voice authentication.
+% \end{itemize}
+
+% \begin{itemize}
+% %\item 48-hour design intensive experience L
+% \item Used machine learning and artificial intelligence to develop an algorithm to traverse an extra-terrestrial planet with a rover on a VR simulation
+% \end{itemize}
+
+% \begin{itemize}
+% \item Made a device to patrol, detect, and non-destructively remove an Unmanned Aerial System (UAS), earning \$750 in funding for continued development
+% \end{itemize}
+
+% \textbf{Aggies Invent AR/VR}\hfill 12/18 - College Station, TX
+
+% \textbf{TAMU Hack 2020 - Krowdsource}\hfill 9/20- College Station, TX
+
+% \newline
+% \begin{itemize}
+% \item Worked with UNITY and various AR and VR headsets to make an application to manipulate CAD models in AR(for main use in auto industry), produced model with HoloLens
+% \end{itemize}
+
+\end{resume}
+\(\)\end{document}
